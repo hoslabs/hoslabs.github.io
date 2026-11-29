@@ -453,6 +453,7 @@ dialog::backdrop { background: #171717b8; }
 .feature-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
 .device-card { overflow: hidden; border-radius: 20px; background: #eeeeee; }
 .device-card img { width: 100%; aspect-ratio: 1.7; object-fit: contain; mix-blend-mode: multiply; padding: .6rem; }
+.about .device-card img { height: auto; aspect-ratio: auto 840 / 658; }
 .device-card figcaption { background: #f5f5f5; padding: 1.35rem 1.6rem; }
 .device-card figcaption p { margin-top: .35rem; color: var(--muted); }
 .lab-overview { padding-bottom: clamp(1.75rem, 4vw, 3rem); }
