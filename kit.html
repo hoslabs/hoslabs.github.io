@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" data-ko-content="반도체 역사 모형, 결정 구조, 소자, 회로 교구재의 학습 목표와 구성품을 확인하세요." content="Explore semiconductor history models, crystal structures, device kits, and circuit kits from HOS Labs.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Kit details | Hands-On Semiconductor Labs</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="kit-detail.js" type="module"></script>
+</head>
+<body class="subpage" id="top">
+  <a class="skip-link" href="#main" data-ko="본문 바로가기">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" data-language-link class="brand"><img src="assets/hos-labs.png" alt="HOS Labs" width="1431" height="239"></a>
+      <nav aria-label="Main navigation" data-ko-label="주 메뉴">
+        <a href="about.html" data-language-link data-ko="회사 소개">About Us</a>
+        <a href="kits.html" data-language-link data-ko="교구재" aria-current="page">Kits</a>
+        <a href="lab.html" data-language-link data-ko="온라인 실습">Online Lab</a>
+        <a href="resources.html" data-language-link data-ko="학습 자료">Resources</a>
+        <a href="contact.html" data-language-link data-ko="문의">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language" data-ko-label="언어 선택">
+          <button type="button" lang="en" aria-label="English" data-language="en" aria-pressed="true">ENG</button>
+          <button type="button" lang="ko" aria-label="한국어" data-language="ko" aria-pressed="false">KOR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap kit-detail-page">
+    <p class="kit-breadcrumb">
+      <a id="kit-catalog-link" href="kits.html" data-language-link data-ko="전체 교구재">All kits</a>
+    </p>
+
+    <p id="kit-status" role="status" data-ko="교구재 정보를 불러오는 중입니다.">Loading kit details.</p>
+    <noscript><p>Enable JavaScript to view this kit’s details. <a class="text-link" href="kits.html">Back to kits</a></p></noscript>
+
+    <article id="kit-detail" hidden aria-labelledby="kit-title">
+      <div class="kit-detail-hero">
+        <figure class="kit-detail-media"><img id="kit-image" alt=""></figure>
+        <div class="kit-detail-summary">
+          <p id="kit-type" class="product-type"></p>
+          <h1 id="kit-title"></h1>
+          <p id="kit-summary"></p>
+          <p id="kit-design-status" class="kit-design-status" hidden></p>
+        </div>
+      </div>
+
+      <div class="kit-detail-grid">
+        <section class="kit-detail-panel" aria-labelledby="kit-learning-title">
+          <h2 id="kit-learning-title" data-ko="학습 목표">Learning objectives</h2>
+          <ul id="kit-goals"></ul>
+        </section>
+        <section class="kit-detail-panel" aria-labelledby="kit-components-title">
+          <h2 id="kit-components-title" data-ko="구성품">Components</h2>
+          <ul id="kit-components"></ul>
+          <ul class="structure-legend" id="kit-colors" aria-label="Component color key" data-ko-label="부품 색상 범례" hidden>
+            <li><i class="swatch-gate" aria-hidden="true"></i><span data-ko="게이트">Gate</span></li>
+            <li><i class="swatch-junctions" aria-hidden="true"></i><span data-ko="소스·드레인">Source / drain</span></li>
+            <li><i class="swatch-insulator" aria-hidden="true"></i><span data-ko="게이트 절연층">Gate insulator</span></li>
+            <li><i class="swatch-silicon" aria-hidden="true"></i><span data-ko="실리콘">Silicon</span></li>
+          </ul>
+        </section>
+        <section class="kit-detail-panel" aria-labelledby="kit-assembly-title">
+          <h2 id="kit-assembly-title" data-ko="조립 및 활용 안내">Assembly and use</h2>
+          <ol id="kit-assembly"></ol>
+          <a class="text-link kit-reference" id="kit-reference" data-ko="역사 자료 보기" target="_blank" rel="noopener" hidden>View historical source</a>
+        </section>
+        <section class="kit-detail-panel kit-order-panel" id="kit-order" aria-labelledby="kit-order-title">
+          <h2 id="kit-order-title" data-ko="주문 문의">Order inquiry</h2>
+          <p data-ko="제품명과 예상 수량을 알려주세요. 학교·기관 주문은 기관명을, 해외 배송은 국가와 우편번호를 함께 적어주세요.">Include the kit name and estimated quantity. For institutional orders, add your organization’s name. For international orders, include the destination country and postal code.</p>
+          <a class="button outline" href="contact.html#orders" data-language-link data-ko="문의 안내 보기">View inquiry information</a>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a href="index.html" data-language-link class="brand"><img src="assets/hos-labs.png" alt="HOS Labs" width="1431" height="239"></a>
+      <span>© 2026 Hands-On Semiconductor Labs</span>
+      <a href="#top" data-ko="맨 위로">Back to top</a>
+    </div>
+  </footer>
+
+</body>
+</html>

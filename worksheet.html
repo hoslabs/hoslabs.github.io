@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" data-ko-content="HOS Labs 수업용 활동지. MOSFET 구조를 관찰하고 CMOS 논리 게이트의 진리표를 기록합니다." content="A Hands-On Semiconductor Labs worksheet for exploring MOSFET structure and recording CMOS truth tables.">
+  <title data-ko="MOSFET과 CMOS 논리 회로 실습 활동지 | HOS Labs">MOSFET and CMOS Logic Worksheet | HOS Labs</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="worksheet.css">
+  <script src="worksheet.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap worksheet-nav">
+      <a href="index.html" data-language-link class="brand"><img src="assets/hos-labs.png" alt="HOS Labs" width="1431" height="239"></a>
+      <div class="header-actions">
+        <a href="resources.html" data-language-link class="button outline" data-ko="학습 자료로 돌아가기">Back to Resources</a>
+        <div class="language-switch" role="group" aria-label="Language" data-ko-label="언어 선택">
+          <button type="button" lang="en" aria-label="English" data-language="en" aria-pressed="true">ENG</button>
+          <button type="button" lang="ko" aria-label="한국어" data-language="ko" aria-pressed="false">KOR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap worksheet">
+    <p class="eyebrow"><span></span> CLASSROOM WORKSHEET</p>
+    <h1 data-ko="MOSFET과 CMOS 논리 회로 실습">MOSFET and CMOS Logic Lab</h1>
+    <p class="worksheet-lead" data-ko="소자 구조를 관찰하고, 입력 조합에 따른 출력을 예측한 뒤 온라인 실습이나 교구를 이용해 확인합니다.">Examine the device structure, predict the output for each input combination, and check your predictions using the online lab or a teaching kit.</p>
+    <p class="worksheet-meta"><span data-ko="이름 ____________________">Name ____________________</span><span data-ko="날짜 ____________________">Date ____________________</span></p>
+    <section aria-labelledby="structure-heading">
+      <h2 id="structure-heading" data-ko="1. MOSFET 관찰하기">1. Examine a MOSFET</h2>
+      <p data-ko="소스(S), 게이트(G), 드레인(D)을 찾으세요. 채널이 형성되는 위치와 게이트 절연층의 위치를 그림이나 글로 설명해 보세요.">Find the source (S), gate (G), and drain (D). Draw or describe where the channel forms and where the gate insulator sits.</p>
+      <div class="answer-space" aria-hidden="true"></div>
+    </section>
+    <section aria-labelledby="truth-heading">
+      <h2 id="truth-heading" data-ko="2. NAND와 NOR의 출력 기록하기">2. Record the NAND and NOR outputs</h2>
+      <p data-ko="입력 A와 B의 각 조합에서 예상한 출력을 적고, 결과를 확인해 기록하세요.">Predict the output for every combination of inputs A and B, then check and record the result.</p>
+      <table>
+        <caption data-ko="입력 조합별 예상 출력과 관찰 결과">Predicted and observed outputs by input combination</caption>
+        <thead>
+          <tr><th scope="col">A</th><th scope="col">B</th><th scope="col" data-ko="NAND 예상">NAND prediction</th><th scope="col" data-ko="NAND 결과">NAND result</th><th scope="col" data-ko="NOR 예상">NOR prediction</th><th scope="col" data-ko="NOR 결과">NOR result</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>0</td><td>0</td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>0</td><td>1</td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>1</td><td>0</td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>1</td><td>1</td><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section aria-labelledby="compare-heading">
+      <h2 id="compare-heading" data-ko="3. 회로 연결과 출력 비교하기">3. Compare wiring and outputs</h2>
+      <p data-ko="NAND와 NOR의 NMOS 연결 방식은 어떻게 다를까요? 두 게이트의 출력에 각각 인버터를 연결하면 어떤 게이트가 되는지 적어 보세요.">How does the NMOS wiring differ between NAND and NOR? Write down which gate each one becomes when you connect an inverter to its output.</p>
+      <div class="answer-space" aria-hidden="true"></div>
+    </section>
+    <div class="worksheet-actions">
+      <button class="button primary" type="button" id="print-worksheet" data-ko="활동지 인쇄">Print worksheet</button>
+      <a class="button outline" href="lab.html" data-language-link data-ko="온라인 실습 열기">Open the online lab</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" data-ko-content="Hands-On Semiconductor Labs의 MOSFET 조립 교구, CMOS 논리 회로, 수업용 실습 자료를 만나보세요." content="Explore Hands-On Semiconductor Kits, an online CMOS logic lab, and classroom resources from HOS Labs.">
+  <meta name="theme-color" content="#ffffff">
+  <title data-ko="Hands-On Semiconductor Labs | 손에 잡히는 반도체">Hands-On Semiconductor Labs</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="presentation.js" type="module"></script>
+</head>
+<body class="presentation-home" id="top">
+  <a class="skip-link" href="#main" data-ko="본문 바로가기">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" data-language-link class="brand"><img src="assets/hos-labs.png" alt="HOS Labs" width="1431" height="239"></a>
+      <nav aria-label="Main navigation" data-ko-label="주 메뉴">
+        <a href="about.html" data-language-link data-ko="회사 소개">About Us</a>
+        <a href="kits.html" data-language-link data-ko="교구재">Kits</a>
+        <a href="lab.html" data-language-link data-ko="온라인 실습">Online Lab</a>
+        <a href="resources.html" data-language-link data-ko="학습 자료">Resources</a>
+        <a href="contact.html" data-language-link data-ko="문의">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language" data-ko-label="언어 선택">
+          <button type="button" lang="en" aria-label="English" data-language="en" aria-pressed="true">ENG</button>
+          <button type="button" lang="ko" aria-label="한국어" data-language="ko" aria-pressed="false">KOR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="presentation" data-presentation>
+      <div class="deck" id="slide-deck">
+        <section class="slide slide-cover" id="intro" aria-labelledby="intro-heading" tabindex="-1">
+          <div class="slide-copy">
+            <h1 id="intro-heading"><span data-ko="손에 잡히는">Hands-On</span><br> <span data-ko="반도체">Semiconductor Labs</span></h1>
+            <p class="cover-tagline" data-ko="손으로 만지고, 원리를 이해하다">Hold the hardware, grasp the concept</p>
+            <p class="cover-description" data-ko="HOS Labs는 학생과 교육자가 반도체 재료, 소자, 회로를 직접 탐구할 수 있도록 조립형 교구재, 온라인 실습, 수업 자료를 개발합니다.">HOS Labs develops hands-on kits, online labs, and teaching resources that help students and educators explore semiconductor materials, devices, and circuits.</p>
+            <div class="slide-actions">
+              <a class="button primary" href="about.html" data-language-link data-ko="HOS Labs 소개">About HOS Labs</a>
+              <a class="button outline" href="kits.html" data-language-link data-ko="교구재 둘러보기">Explore Our Kits</a>
+            </div>
+          </div>
+          <div class="slide-cover-media">
+            <figure class="slide-figure"><img src="assets/first-mosfet.webp" width="840" height="658" alt="Design rendering of the First MOSFET model" data-ko-alt="First MOSFET 모형 설계 시안" fetchpriority="high"><figcaption data-ko="First MOSFET · 설계 시안">First MOSFET · Design rendering</figcaption></figure>
+          </div>
+          <div class="slide-footer">
+            <button type="button" class="deck-arrow" aria-label="Previous slide" data-ko-label="이전 슬라이드" disabled><span aria-hidden="true">←</span></button>
+            <button type="button" class="deck-arrow" aria-controls="kits" aria-label="Next slide" data-ko-label="다음 슬라이드"><span aria-hidden="true">→</span></button>
+          </div>
+        </section>
+        <section class="slide slide-catalog" id="kits" aria-labelledby="kits-heading" tabindex="-1">
+          <div class="slide-copy">
+            <h2 id="kits-heading" data-ko="교구재">Kits</h2>
+            <p data-ko="결정 구조, 반도체 소자와 논리 회로를 직접 조립하며 살펴보세요.">Explore crystal structures, semiconductor devices, and logic circuits through hands-on assembly.</p>
+            <a class="button primary" href="kits.html" data-language-link data-ko="전체 교구재 보기">View all kits</a>
+          </div>
+          <div class="slide-gallery"><figure class="slide-figure"><img src="assets/nmos-layers.webp" width="661" height="314" alt=""><figcaption data-ko="MOSFET 조립 키트">MOSFET Assembly Kit</figcaption></figure><figure class="slide-figure"><img src="assets/cmos-gates.webp" width="595" height="469" alt=""><figcaption data-ko="CMOS 논리 회로 키트">CMOS Logic Circuit Kit</figcaption></figure><figure class="slide-figure"><img src="assets/catalog/single-crystal-si-150mm.webp" width="1620" height="1225" alt=""><figcaption data-ko="실리콘 단결정 구조 모형">Single Crystal Si</figcaption></figure></div>
+          <div class="slide-footer">
+            <button type="button" class="deck-arrow" aria-controls="intro" aria-label="Previous slide" data-ko-label="이전 슬라이드"><span aria-hidden="true">←</span></button>
+            <button type="button" class="deck-arrow" aria-controls="lab" aria-label="Next slide" data-ko-label="다음 슬라이드"><span aria-hidden="true">→</span></button>
+          </div>
+        </section>
+        <section class="slide slide-lab" id="lab" aria-labelledby="lab-heading" tabindex="-1">
+          <div class="slide-copy">
+            <h2 id="lab-heading" data-ko="온라인 실습">Online Lab</h2>
+            <p data-ko="평면형 MOSFET과 FinFET을 비교하고, 논리 게이트의 입력을 바꿔 진리표를 확인해 보세요.">Compare planar MOSFET and FinFET structures, then try a logic gate and check its truth table.</p>
+            <a class="button primary" href="lab.html" data-language-link data-ko="온라인 실습 열기">Open Online Lab</a>
+          </div>
+          <div class="slide-gallery slide-gallery-pair"><figure class="slide-figure"><img src="assets/nmos-layers.webp" width="661" height="314" alt=""><figcaption data-ko="평면형 MOSFET">Planar MOSFET</figcaption></figure><figure class="slide-figure"><img src="assets/finfet-structure.webp" width="1040" height="670" alt=""><figcaption data-ko="FinFET">FinFET</figcaption></figure></div>
+          <div class="slide-footer">
+            <button type="button" class="deck-arrow" aria-controls="kits" aria-label="Previous slide" data-ko-label="이전 슬라이드"><span aria-hidden="true">←</span></button>
+            <button type="button" class="deck-arrow" aria-controls="education" aria-label="Next slide" data-ko-label="다음 슬라이드"><span aria-hidden="true">→</span></button>
+          </div>
+        </section>
+        <section class="slide slide-resources" id="education" aria-labelledby="education-heading" tabindex="-1">
+          <div class="slide-copy">
+            <h2 id="education-heading" data-ko="학습 자료">Resources</h2>
+            <p data-ko="결정 구조 모형 조립부터 논리 회로 실습까지, 교구재와 함께 수업과 개인 학습에 활용할 자료를 찾아보세요.">Find materials for teaching and self-study, from building crystal models to testing logic circuits.</p>
+            <a class="button primary" href="resources.html" data-language-link data-ko="학습 자료 보기">Browse resources</a>
+          </div>
+          <ul class="slide-list slide-resource-links">
+            <li><a href="resources.html#history" data-language-link data-ko="반도체 역사">Semiconductor History</a></li>
+            <li>
+              <a href="resources.html#kit-resources" data-language-link>
+                <span data-ko="학습 가이드 및 강의용 PDF">Learning guides and lecture PDFs</span>
+                <span class="slide-resource-note" data-ko="Si 자료 제공 중 · Ge, GaAs, InP 준비 중">Si PDFs available · Ge, GaAs, and InP in preparation</span>
+              </a>
+            </li>
+            <li><a href="resources.html#education" data-language-link data-ko="수업 활동 및 활동지">Classroom activities and worksheet</a></li>
+          </ul>
+          <div class="slide-footer">
+            <button type="button" class="deck-arrow" aria-controls="lab" aria-label="Previous slide" data-ko-label="이전 슬라이드"><span aria-hidden="true">←</span></button>
+            <button type="button" class="deck-arrow" aria-controls="contact" aria-label="Next slide" data-ko-label="다음 슬라이드"><span aria-hidden="true">→</span></button>
+          </div>
+        </section>
+        <section class="slide slide-contact" id="contact" aria-labelledby="contact-heading" tabindex="-1">
+          <div class="slide-copy">
+            <h2 id="contact-heading" data-ko="문의">Contact</h2>
+            <p data-ko="수업 활용, 학교·기관 단체 구매, 해외 주문 문의에 필요한 정보를 확인해 보세요.">Find information about classroom use, institutional orders, and international orders.</p>
+            <a class="button primary" href="contact.html" data-language-link data-ko="문의 안내 보기">Contact information</a>
+          </div>
+          <ul class="slide-list">
+            <li data-ko="제품·수업 활용">Products and classroom use</li>
+            <li data-ko="학교·기관 단체 주문">Institutional orders</li>
+            <li data-ko="해외 주문">International orders</li>
+          </ul>
+          <div class="slide-footer">
+            <button type="button" class="deck-arrow" aria-controls="education" aria-label="Previous slide" data-ko-label="이전 슬라이드"><span aria-hidden="true">←</span></button>
+            <button type="button" class="deck-arrow" aria-label="Next slide" data-ko-label="다음 슬라이드" disabled><span aria-hidden="true">→</span></button>
+          </div>
+        </section>
+      </div>
+      <p class="visually-hidden" data-deck-status role="status"></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a href="index.html" data-language-link class="brand"><img src="assets/hos-labs.png" alt="HOS Labs" width="1431" height="239"></a>
+      <span>© 2026 Hands-On Semiconductor Labs</span>
+      <a href="#top" data-ko="맨 위로">Back to top</a>
+    </div>
+  </footer>
+
+</body>
+</html>

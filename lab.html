@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" data-ko-content="Hands-On Semiconductor Labs의 MOSFET 조립 교구, CMOS 논리 회로, 수업용 실습 자료를 만나보세요." content="Explore Hands-On Semiconductor Kits, an online CMOS logic lab, and classroom resources from HOS Labs.">
+  <meta name="theme-color" content="#ffffff">
+  <title data-ko="온라인 실습 | Hands-On Semiconductor Labs">Online Lab | Hands-On Semiconductor Labs</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body class="subpage">
+  <a class="skip-link" href="#main" data-ko="본문 바로가기">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a href="index.html" data-language-link class="brand"><img src="assets/hos-labs.png" alt="HOS Labs" width="1431" height="239"></a>
+      <nav aria-label="Main navigation" data-ko-label="주 메뉴">
+        <a href="about.html" data-language-link data-ko="회사 소개">About Us</a>
+        <a href="kits.html" data-language-link data-ko="교구재">Kits</a>
+        <a href="lab.html" data-language-link data-ko="온라인 실습" aria-current="page">Online Lab</a>
+        <a href="resources.html" data-language-link data-ko="학습 자료">Resources</a>
+        <a href="contact.html" data-language-link data-ko="문의">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language" data-ko-label="언어 선택">
+          <button type="button" lang="en" aria-label="English" data-language="en" aria-pressed="true">ENG</button>
+          <button type="button" lang="ko" aria-label="한국어" data-language="ko" aria-pressed="false">KOR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="section lab-overview">
+      <div class="wrap">
+        <div class="lab-intro">
+          <h1 id="lab-title" data-ko="온라인 실습">Online Lab</h1>
+          <p data-ko="결정 구조를 조립하는 실습부터 소자 구조, 메모리 동작, 논리 회로까지 차례로 살펴봅니다.">Start with crystal structures, then explore semiconductor devices, memory operation, and logic circuits.</p>
+        </div>
+        <nav class="lab-topic-nav" aria-label="Lab topics" data-ko-label="실습 주제">
+          <a href="#materials-lab" data-ko="소재 구조 조립">Crystal Assembly</a>
+          <a href="#device-structure" data-ko="소자 구조·TCAD">Devices &amp; TCAD</a>
+          <a href="#memory-lab" data-ko="메모리 동작">Memory Operation</a>
+          <a href="#lab" data-ko="논리 게이트">Logic Gates</a>
+        </nav>
+      </div>
+    </div>
+
+    <section class="section lab-module-section" id="materials-lab" aria-labelledby="materials-lab-title">
+      <div class="wrap">
+        <div class="section-title">
+          <h2 id="materials-lab-title" data-ko="소재 구조 조립">Crystal Assembly</h2>
+          <p data-ko="원자의 위치와 결합을 따라가며 결정의 반복 단위가 어떻게 만들어지는지 살펴봅니다.">Follow atom positions and bonds to see how a repeating crystal structure is built.</p>
+        </div>
+        <div class="device-grid">
+          <article class="lab-module">
+            <h3 data-ko="실리콘 유닛셀 조립">Build a silicon unit cell</h3>
+            <p class="lab-module-status" data-ko="온라인 실습 준비 중">Online activity in preparation</p>
+            <p data-ko="꼭짓점, 면 중심, 내부에 원자를 놓고 결합을 연결한 뒤, 한 유닛셀에 속하는 원자 수를 세어 봅니다.">Place atoms at the corners, face centers, and inside the unit cell. Connect their bonds and count the atoms that belong to one cell.</p>
+            <a class="text-link" href="resources.html#kit-resources" data-language-link data-ko="학습 가이드 보기">View the learning guide</a>
+          </article>
+          <figure class="device-card lab-crystal-figure">
+            <img src="assets/catalog/single-crystal-si-150mm.webp" alt="Assembled Single Crystal Si kit" data-ko-alt="조립된 실리콘 단결정 교구" width="1620" height="1225" loading="lazy">
+            <figcaption data-ko="Single Crystal Si 교구 조립 시안">Single Crystal Si kit · Assembly rendering</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="device-structure" aria-labelledby="device-title">
+      <div class="wrap">
+        <div class="section-title">
+          <h2 id="device-title" data-ko="소자 구조와 TCAD">Device Structure and TCAD</h2>
+          <p data-ko="평면형 MOSFET과 FinFET에서 게이트가 채널을 제어하는 구조를 비교해 보세요.">Compare how the gate controls the channel in a planar MOSFET and a FinFET.</p>
+        </div>
+        <div class="device-grid">
+          <figure class="device-card">
+            <img src="assets/nmos-layers.webp" alt="Exploded view of a planar MOSFET" data-ko-alt="평면형 MOSFET의 분해 구조" width="661" height="314">
+            <figcaption><h3 data-ko="평면형 MOSFET">Planar MOSFET</h3><p data-ko="게이트는 채널의 윗면에 놓입니다.">The gate sits above the channel.</p></figcaption>
+          </figure>
+          <figure class="device-card">
+            <img src="assets/finfet-structure.webp" alt="FinFET structure with a gate around the raised fin" data-ko-alt="게이트가 돌출된 핀을 감싸는 FinFET 구조" width="1040" height="670">
+            <figcaption><h3>FinFET</h3><p data-ko="게이트는 실리콘 핀의 윗면과 양옆을 감쌉니다.">The gate wraps around the top and both sides of the silicon fin.</p></figcaption>
+          </figure>
+        </div>
+        <ul class="structure-legend device-legend" aria-label="Component color key" data-ko-label="부품 색상 범례">
+          <li><i class="swatch-gate" aria-hidden="true"></i><span data-ko="게이트">Gate</span></li>
+          <li><i class="swatch-junctions" aria-hidden="true"></i><span data-ko="소스·드레인">Source / drain</span></li>
+          <li><i class="swatch-insulator" aria-hidden="true"></i><span data-ko="게이트 절연층">Gate insulator</span></li>
+          <li><i class="swatch-silicon" aria-hidden="true"></i><span data-ko="실리콘">Silicon</span></li>
+        </ul>
+        <article class="lab-module lab-tcad-module">
+          <h3 data-ko="기초 TCAD · MOSFET 특성">Introductory TCAD · MOSFET characteristics</h3>
+          <p class="lab-module-status" data-ko="온라인 실습 준비 중">Online activity in preparation</p>
+          <p data-ko="게이트와 드레인 전압을 바꾸며 채널의 전위 분포와 전류–전압(I–V) 곡선의 변화를 비교합니다.">Vary the gate and drain voltages to compare the channel potential and current–voltage (I–V) curves.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section lab-module-section" id="memory-lab" aria-labelledby="memory-lab-title">
+      <div class="wrap">
+        <div class="section-title">
+          <h2 id="memory-lab-title" data-ko="메모리 동작 원리">Memory Operation</h2>
+          <p data-ko="메모리 셀이 데이터를 저장하고 읽는 과정을 동작 단계별로 살펴봅니다.">Follow the steps a memory cell takes to store and read data.</p>
+        </div>
+        <div class="device-grid">
+          <article class="lab-module">
+            <h3 data-ko="DRAM 셀 (1T1C)">DRAM Cell (1T1C)</h3>
+            <p class="lab-module-status" data-ko="온라인 실습 준비 중">Online activity in preparation</p>
+            <p data-ko="워드라인과 비트라인이 쓰기와 읽기에 어떻게 쓰이는지, 저장 전하를 왜 주기적으로 복원하는지 살펴봅니다.">Trace the word line and bit line during writes and reads, and explore why DRAM needs refresh.</p>
+          </article>
+          <article class="lab-module">
+            <h3 data-ko="플래시 메모리 셀">Flash Memory Cell</h3>
+            <p class="lab-module-status" data-ko="온라인 실습 준비 중">Online activity in preparation</p>
+            <p data-ko="쓰기·소거에 따라 셀의 문턱전압이 어떻게 달라지고, 읽기에서 그 차이를 어떻게 감지하는지 살펴봅니다.">See how programming and erasing change the cell’s threshold voltage and how a read detects the difference.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lab" id="lab" aria-labelledby="logic-gates-title">
+      <div class="wrap">
+        <div class="section-title">
+          <h2 id="logic-gates-title" data-ko="논리 게이트 실습">Logic Gates</h2>
+          <p data-ko="입력 A를 눌러 0과 1을 바꾸고, 회로와 파형에서 출력 Y가 어떻게 변하는지 확인해 보세요.">Toggle input A between 0 and 1 to see how output Y changes in the circuit and waveforms.</p>
+        </div>
+
+        <div class="demo" data-gate="not">
+          <div class="demo-top">
+            <label for="gate" data-ko="논리 게이트">Logic gate</label>
+            <div class="select-wrap">
+              <select id="gate">
+                <option value="not" data-ko="CMOS 인버터" selected>CMOS Inverter</option>
+                <option value="nand">NAND</option>
+                <option value="nor">NOR</option>
+                <option value="and">AND</option>
+                <option value="or">OR</option>
+              </select>
+            </div>
+          </div>
+          <div class="demo-body">
+            <div class="demo-stage">
+              <div class="demo-flow">
+                <div class="inputs">
+                  <button class="signal" type="button" id="input-a" aria-label="Input A" data-ko-label="입력 A" aria-pressed="false"><span><span class="inverter-input-label" data-ko="입력">Input</span> A</span> <strong>0</strong></button>
+                  <button class="signal" type="button" id="input-b" aria-label="Input B" data-ko-label="입력 B" aria-pressed="false" hidden>B <strong>0</strong></button>
+                </div>
+                <span class="wire" aria-hidden="true"></span>
+                <div class="gate-display" id="gate-display" aria-hidden="true">NOT</div>
+                <span class="wire" aria-hidden="true"></span>
+                <output class="signal-result active" id="signal-y" aria-live="polite"><span data-ko="출력 Y">Output Y</span><strong>1</strong></output>
+              </div>
+              <figure class="inverter-diagram">
+                <svg id="inverter-circuit" data-input="0" viewBox="0 0 320 250" role="img" aria-labelledby="inverter-title inverter-description">
+                  <title id="inverter-title" data-ko="CMOS 인버터 회로도">CMOS inverter schematic</title>
+                  <desc id="inverter-description" data-ko="입력 A는 두 트랜지스터의 게이트에 연결됩니다. PMOS가 출력 커패시터를 충전하고 NMOS가 방전합니다. 화살표는 전환 중 전류 방향을 표시합니다.">Input A drives both transistor gates. The PMOS charges the output capacitor, and the NMOS discharges it. Arrows show the direction of current during a transition.</desc>
+                  <defs>
+                    <path id="inverter-charge-route" d="M176 32V50H167V90H176V125H265V166"/>
+                    <path id="inverter-discharge-route" d="M265 166V125H176V160H167V200H176V215"/>
+                  </defs>
+                  <path d="M32 125H91 M91 70V180 M91 70H137 M91 180H149 M149 49V91 M149 159V201"/>
+                  <circle class="inverter-bubble" cx="143" cy="70" r="6"/>
+                  <circle cx="32" cy="125" r="3"/>
+                  <circle cx="91" cy="125" r="3"/>
+                  <text x="32" y="109" text-anchor="middle">A</text>
+
+                  <g class="inverter-branch inverter-pull-up">
+                    <path d="M164 29H188 M176 29V50H167V90H176V125"/>
+                    <text x="176" y="19" text-anchor="middle">VDD</text>
+                    <text x="200" y="69">PMOS</text>
+                    <text class="inverter-state" id="pmos-state" x="200" y="89">ON</text>
+                  </g>
+                  <g class="inverter-branch inverter-pull-down">
+                    <path d="M176 125V160H167V200H176V218 M164 218H188 M168 223H184 M172 228H180"/>
+                    <text x="176" y="247" text-anchor="middle">GND</text>
+                    <text x="200" y="179">NMOS</text>
+                    <text class="inverter-state" id="nmos-state" x="200" y="199">OFF</text>
+                  </g>
+                  <g class="inverter-capacitor">
+                    <path d="M253 169H277 M253 177H277 M265 177V218 M255 218H275 M258 223H272 M261 228H269"/>
+                    <text x="283" y="177">C<tspan baseline-shift="sub" font-size=".7em">L</tspan></text>
+                  </g>
+                  <g class="inverter-output-path">
+                    <path d="M176 125H288 M265 125V169"/>
+                    <circle cx="176" cy="125" r="3.5"/>
+                    <circle cx="265" cy="125" r="3"/>
+                    <circle cx="288" cy="125" r="3"/>
+                    <text x="288" y="109" text-anchor="middle">Y</text>
+                  </g>
+                  <g aria-hidden="true">
+                    <path class="inverter-flow-arrow" d="M-6 -5L6 0L-6 5Z" hidden/>
+                    <path class="inverter-flow-arrow" d="M-6 -5L6 0L-6 5Z" hidden/>
+                  </g>
+                </svg>
+              </figure>
+            </div>
+            <div class="demo-results">
+              <figure class="inverter-waveforms">
+                <figcaption id="inverter-waveforms-title" data-ko="입출력 파형">Input and output waveforms</figcaption>
+                <svg viewBox="0 0 320 166" role="img" aria-labelledby="inverter-waveforms-title" aria-describedby="inverter-waveforms-description">
+                  <desc id="inverter-waveforms-description" data-ko="입력 A와 출력 Y의 논리 레벨을 같은 시간축에 표시합니다. 입력이 바뀌면 출력은 반대 방향으로 변합니다.">The logic levels of A and Y share a time axis. When the input changes, the output moves in the opposite direction.</desc>
+                  <defs>
+                    <clipPath id="inverter-waveform-clip">
+                      <rect id="inverter-waveform-reveal" x="0" y="0" width="320" height="166"/>
+                    </clipPath>
+                  </defs>
+                  <path class="waveform-grid" d="M54 18H308 M54 54H308 M54 90H308 M54 126H308"/>
+                  <path class="waveform-guide" id="inverter-waveform-edge" d="M124 8V132" hidden/>
+                  <path class="waveform-axis" d="M54 143H308 M303 139L308 143L303 147"/>
+                  <text class="waveform-label" x="9" y="43">A</text>
+                  <text class="waveform-label waveform-output" x="9" y="115">Y</text>
+                  <g class="waveform-ticks" text-anchor="end">
+                    <text x="43" y="23">1</text><text x="43" y="59">0</text>
+                    <text x="43" y="95">1</text><text x="43" y="131">0</text>
+                    <text x="308" y="164" data-ko="시간">Time</text>
+                  </g>
+                  <g clip-path="url(#inverter-waveform-clip)">
+                    <path class="waveform-trace" id="inverter-input-wave" d="M54 54H308"/>
+                    <path class="waveform-trace waveform-output" id="inverter-output-wave" d="M54 90H308"/>
+                  </g>
+                </svg>
+              </figure>
+              <p class="gate-note" id="gate-note">When A goes low, the PMOS charges the output capacitor and Y rises to VDD (logic 1).</p>
+              <table class="truth">
+                <caption data-ko="진리표">Truth table</caption>
+                <thead><tr><th scope="col">A</th><th scope="col" id="b-heading" hidden>B</th><th scope="col">Y</th></tr></thead>
+                <tbody id="truth-rows">
+                  <tr class="current" aria-current="true"><td>0</td><td>1</td></tr>
+                  <tr><td>1</td><td>0</td></tr>
+                </tbody>
+              </table>
+              <noscript><p class="gate-note" data-ko="입력을 바꾸려면 브라우저에서 JavaScript를 활성화해 주세요.">Enable JavaScript in your browser to change inputs.</p></noscript>
+            </div>
+          </div>
+        </div>
+        <a class="text-link" href="resources.html#education" data-language-link data-ko="수업 활동에 활용하기">Use this in class</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a href="index.html" data-language-link class="brand"><img src="assets/hos-labs.png" alt="HOS Labs" width="1431" height="239"></a>
+      <span>© 2026 Hands-On Semiconductor Labs</span>
+      <a href="#top" data-ko="맨 위로">Back to top</a>
+    </div>
+  </footer>
+
+</body>
+</html>
