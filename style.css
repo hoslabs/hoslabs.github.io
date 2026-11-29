@@ -309,7 +309,7 @@ dialog::backdrop { background: #171717b8; }
   }
   .site-header nav { column-gap: calc(clamp(.45rem, 1.8vw, .9rem) + 2px); }
   .site-header nav a {
-    font-size: clamp(.8125rem, 3.6vw, .875rem);
+    font-size: calc(clamp(.8125rem, 3.6vw, .875rem) + 1px);
     letter-spacing: -.02em;
   }
   .hero-inner, .demo-body, .about-inner, .info-inner { grid-template-columns: 1fr; }
