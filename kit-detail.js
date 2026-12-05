@@ -1,6 +1,6 @@
 import { localized } from "./locale.js";
 import { products } from "./products.js";
-import { kitContent } from "./kit-content.js";
+import { kitContent } from "./kit-content.js?v=20261205-2";
 
 const detail = document.querySelector("#kit-detail");
 const status = document.querySelector("#kit-status");
@@ -36,7 +36,10 @@ async function loadKit() {
 
   try {
     // Use the catalog as the single source for existing card titles, images and summaries.
-    const response = await fetch(new URL("kits.html", import.meta.url));
+    const catalogUrl = new URL("kits.html", import.meta.url);
+    // Keep catalog data on the same cache revision as the detail page.
+    catalogUrl.search = new URL(import.meta.url).search;
+    const response = await fetch(catalogUrl);
     if (!response.ok) throw new Error("Kit catalog unavailable");
     const catalog = new DOMParser().parseFromString(await response.text(), "text/html");
     const card = catalog.getElementById(key);
