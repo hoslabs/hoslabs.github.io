@@ -163,15 +163,35 @@ export const kitContent = {
     ],
   },
   hbm: {
+    alt: ["공통 인터포저 위에 왼쪽 SoC와 오른쪽 12단 HBM4 스택을 올린 조립 모형", "Assembled model with a SoC on the left and a 12-high HBM4 stack on the right, sharing an interposer"],
     goals: [
-      ["여러 DRAM 다이가 하나의 HBM 스택을 이루는 방식을 설명합니다.", "Explain how multiple DRAM dies form a single HBM stack."],
-      ["다이를 수직으로 관통하는 TSV와 인접한 다이 사이의 연결 위치를 구분합니다.", "Distinguish TSVs inside the dies from the connections between adjacent dies."],
+      ["SoC와 HBM 스택이 공통 인터포저를 통해 연결되는 구조를 설명합니다.", "Explain how a shared interposer connects the SoC and HBM stack."],
+      ["다이를 수직으로 관통하는 TSV와 인접한 다이 사이의 접합부를 구분합니다.", "Distinguish TSVs through the dies from the bonds between adjacent dies."],
     ],
     components: [
-      ["DRAM 다이 적층과 수직 연결을 모형으로 표현할 예정입니다. 부품과 수량은 설계 후 확정합니다.", "The model will show stacked DRAM dies and their vertical connections. Parts and quantities will be confirmed after design."],
+      ["BGA 받침, 패키지 기판, C4 범프 받침, 정렬 키 2개, 인터포저와 RDL 삽입판", "BGA carrier, package substrate, C4 bump carrier, two alignment keys, interposer, and RDL insert"],
+      ["SoC, 로직 베이스 다이, DRAM 다이 12장, 탈착식 언더필 단면 패널", "SoC, logic base die, 12 DRAM dies, and a removable underfill panel"],
+      ["TSV 위치를 보여주는 모서리 정렬 핀 4개", "Four corner alignment pins representing TSVs"],
     ],
     assembly: [
-      ["관찰 활동에서 DRAM 다이의 층을 구분하고, 한 층의 신호가 다른 층으로 이어지는 경로를 따라갑니다.", "In the viewing activity, identify the DRAM die layers and trace a signal path from one layer to another."],
+      ["BGA 받침과 패키지 기판을 결합하고, 정렬 키에 맞춰 C4 범프 받침과 인터포저를 올립니다.", "Join the BGA carrier and package substrate, then align the C4 bump carrier and interposer on the locating keys."],
+      ["RDL 삽입판을 홈에 넣고, 왼쪽에 SoC, 오른쪽에 로직 베이스 다이를 올립니다.", "Seat the RDL insert, then place the SoC on the left and the logic base die on the right."],
+      ["앞쪽 왼쪽 모서리에 굵은 핀을, 나머지 모서리에 가는 핀을 꽂습니다. 큰 구멍을 굵은 핀에 맞춰 DRAM 다이 12장을 쌓습니다.", "Fit the thick pin at the front left and the thin pins at the other corners. Align the larger hole with the thick pin and stack all 12 DRAM dies."],
+      ["로직 베이스 다이 뒤쪽에 언더필 단면 패널을 끼웁니다.", "Fit the underfill panel behind the logic base die."],
+    ],
+    diagrams: [
+      {
+        src: ["assets/catalog/hbm-assembled-ko.webp", "assets/catalog/hbm-assembled-en.webp"],
+        size: [2020, 1160],
+        caption: ["조립 완성 시안 · 120 × 65 × 58.6 mm", "Assembled model · 120 × 65 × 58.6 mm"],
+        alt: ["완성된 패키지와 HBM 상면의 네 모서리 핀 위치", "Assembled package and top view of the four HBM corner pins"],
+      },
+      {
+        src: ["assets/catalog/hbm-parts-ko.webp", "assets/catalog/hbm-parts-en.webp"],
+        size: [2200, 1690],
+        caption: ["부품 구성도 · 12종, 총 26개", "Parts layout · 12 types, 26 pieces"],
+        alt: ["패키지 기판, SoC, HBM 적층 부품과 각 출력 수량", "Package substrate, SoC, and HBM stack parts with print quantities"],
+      },
     ],
   },
   "3d-nand-flash": {

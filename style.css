@@ -760,6 +760,11 @@ dialog::backdrop { background: #171717b8; }
 .kit-detail-summary > #kit-summary { font-size: clamp(1rem, 1.45vw, 1.2rem); }
 .kit-design-status { margin-top: .55rem; font-size: .93rem; }
 .kit-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: clamp(2rem, 5vw, 4.25rem); }
+.kit-detail-diagrams { margin-top: clamp(2rem, 5vw, 4.25rem); }
+.kit-detail-diagrams h2 { margin-bottom: .9rem; }
+#kit-diagram-figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.kit-detail-diagrams img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.kit-detail-diagrams figcaption { margin-top: .55rem; color: var(--muted); }
 .kit-detail-panel { padding: clamp(1.35rem, 3vw, 2.2rem); border-radius: 20px; background: #f5f5f5; }
 .kit-detail-panel > h2 { font-size: clamp(1.3rem, 2.35vw, 1.85rem); margin-bottom: .7rem; }
 .kit-detail-panel > :is(ul, ol) { margin: 0; padding-left: 1.2rem; }
@@ -771,5 +776,5 @@ dialog::backdrop { background: #171717b8; }
 .kit-order-panel .button, .kit-reference { margin-top: 1rem; }
 
 @media (max-width: 760px) {
-  .kit-detail-hero, .kit-detail-grid { grid-template-columns: 1fr; }
+  .kit-detail-hero, .kit-detail-grid, #kit-diagram-figures { grid-template-columns: 1fr; }
 }
