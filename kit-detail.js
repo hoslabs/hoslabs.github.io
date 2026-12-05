@@ -66,10 +66,6 @@ async function loadKit() {
     }
     document.querySelector("#kit-colors").hidden = !legacy?.componentColors;
 
-    const diagrams = document.querySelector("#kit-diagrams");
-    const figures = document.querySelector("#kit-diagram-figures");
-    if (supplemental.diagrams) diagrams.hidden = false;
-
     function render() {
       const name = localizeElement(title);
       document.title = `${name} | Hands-On Semiconductor Labs`;
@@ -77,25 +73,6 @@ async function loadKit() {
       document.querySelector("#kit-type").textContent = localizeElement(card.querySelector(".product-type"));
       document.querySelector("#kit-summary").textContent = localizeElement(title.nextElementSibling);
       if (art) image.alt = localized(...(supplemental.alt ?? legacy?.alt ?? [name, name]));
-      if (supplemental.diagrams) {
-        figures.replaceChildren(...supplemental.diagrams.map(({ src, size, caption, alt }) => {
-          const figure = document.createElement("figure");
-          const link = document.createElement("a");
-          const picture = document.createElement("img");
-          const label = document.createElement("figcaption");
-          link.href = localized(...src);
-          link.target = "_blank";
-          link.rel = "noopener";
-          picture.src = link.href;
-          [picture.width, picture.height] = size;
-          picture.loading = "lazy";
-          picture.alt = localized(...alt);
-          label.textContent = localized(...caption);
-          link.append(picture);
-          figure.append(link, label);
-          return figure;
-        }));
-      }
       if (supplemental.reference) reference.textContent = localized(...supplemental.reference.label);
       const designStatus = document.querySelector("#kit-design-status");
       if (proposal) {

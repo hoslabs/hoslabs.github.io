@@ -174,24 +174,7 @@ export const kitContent = {
       ["TSV 위치를 보여주는 모서리 정렬 핀 4개", "Four corner alignment pins representing TSVs"],
     ],
     assembly: [
-      ["BGA 받침과 패키지 기판을 결합하고, 정렬 키에 맞춰 C4 범프 받침과 인터포저를 올립니다.", "Join the BGA carrier and package substrate, then align the C4 bump carrier and interposer on the locating keys."],
-      ["RDL 삽입판을 홈에 넣고, 왼쪽에 SoC, 오른쪽에 로직 베이스 다이를 올립니다.", "Seat the RDL insert, then place the SoC on the left and the logic base die on the right."],
-      ["앞쪽 왼쪽 모서리에 굵은 핀을, 나머지 모서리에 가는 핀을 꽂습니다. 큰 구멍을 굵은 핀에 맞춰 DRAM 다이 12장을 쌓습니다.", "Fit the thick pin at the front left and the thin pins at the other corners. Align the larger hole with the thick pin and stack all 12 DRAM dies."],
-      ["로직 베이스 다이 뒤쪽에 언더필 단면 패널을 끼웁니다.", "Fit the underfill panel behind the logic base die."],
-    ],
-    diagrams: [
-      {
-        src: ["assets/catalog/hbm-assembled-ko.webp", "assets/catalog/hbm-assembled-en.webp"],
-        size: [2020, 1160],
-        caption: ["조립 완성 시안 · 120 × 65 × 58.6 mm", "Assembled model · 120 × 65 × 58.6 mm"],
-        alt: ["완성된 패키지와 HBM 상면의 네 모서리 핀 위치", "Assembled package and top view of the four HBM corner pins"],
-      },
-      {
-        src: ["assets/catalog/hbm-parts-ko.webp", "assets/catalog/hbm-parts-en.webp"],
-        size: [2200, 1690],
-        caption: ["부품 구성도 · 12종, 총 26개", "Parts layout · 12 types, 26 pieces"],
-        alt: ["패키지 기판, SoC, HBM 적층 부품과 각 출력 수량", "Package substrate, SoC, and HBM stack parts with print quantities"],
-      },
+      ["관찰 활동에서 DRAM 다이의 층을 구분하고, 한 층의 신호가 다른 층으로 이어지는 경로를 따라갑니다.", "In the viewing activity, identify the DRAM die layers and trace a signal path from one layer to another."],
     ],
   },
   "3d-nand-flash": {
