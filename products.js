@@ -10,7 +10,7 @@ export const products = {
     ],
   },
   "first-transistor": {
-    image: "assets/first-transistor.webp?v=0.1",
+    image: "assets/first-transistor.webp?v=0.2",
     reference: "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
     alt: ["투명 C형 지지대, 굽은 스프링, 저마늄에 닿는 두 금박 접점을 재현한 최초의 점접촉 트랜지스터 모형", "Model of the first point-contact transistor with a clear C-shaped frame, bent spring, and two gold-foil contacts on germanium"],
     points: [
