@@ -31,12 +31,13 @@ export const kitContent = {
   },
   "first-transistor": {
     components: [
-      ["저마늄 바닥과 지지 쐐기 표현", "Germanium base and support wedge representations"],
-      ["가까이 배치된 금색 점접점 두 개", "Two closely spaced gold-colored point contacts"],
+      ["투명 C형 지지대와 쐐기를 누르는 굽은 스프링", "A clear C-shaped frame and a bent spring that presses down on the wedge"],
+      ["쐐기 끝에서 나뉘는 두 금박 접점", "Two gold-foil contacts separated at the wedge tip"],
+      ["저마늄 조각과 그 아래 금속 베이스 전극", "A germanium slab and the metal base electrode underneath"],
     ],
     assembly: [
-      ["저마늄 표면과 쐐기 끝이 만나는 부분을 찾습니다.", "Locate the tip of the wedge where it meets the germanium surface."],
-      ["두 접점 끝의 간격과 저마늄 표면에 닿는 위치를 관찰합니다.", "Observe the gap between the contacts and where each touches the germanium."],
+      ["굽은 스프링이 쐐기에 힘을 가하는 위치를 찾습니다.", "Locate where the bent spring presses on the wedge."],
+      ["쐐기 가장자리의 금박을 따라가 두 접점 끝이 저마늄에 닿는 위치를 비교합니다.", "Follow the gold foil along the wedge and compare where the two tips touch the germanium."],
     ],
   },
   "first-ic": {

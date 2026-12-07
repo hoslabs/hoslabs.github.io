@@ -10,9 +10,9 @@ export const products = {
     ],
   },
   "first-transistor": {
-    image: "assets/first-transistor.webp",
+    image: "assets/first-transistor.webp?v=0.1",
     reference: "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
-    alt: ["플라스틱 쐐기와 저마늄 위의 두 금 접점을 보여 주는 최초의 점접촉 트랜지스터 모형", "A point-contact transistor model showing a plastic wedge and two gold contacts on germanium"],
+    alt: ["투명 C형 지지대, 굽은 스프링, 저마늄에 닿는 두 금박 접점을 재현한 최초의 점접촉 트랜지스터 모형", "Model of the first point-contact transistor with a clear C-shaped frame, bent spring, and two gold-foil contacts on germanium"],
     points: [
       ["존 바딘과 월터 브래튼이 벨 연구소에서 만든 점접촉 트랜지스터의 구조를 살펴봅니다.", "Examine the point-contact device built by John Bardeen and Walter Brattain at Bell Labs."],
       ["플라스틱 쐐기가 저마늄 표면에 가깝게 배치된 두 금 접점을 어떻게 지지하는지 관찰합니다.", "See how a plastic wedge holds two closely spaced gold contacts against the germanium surface."],
