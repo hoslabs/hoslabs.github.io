@@ -1,5 +1,5 @@
 import { localized } from "./locale.js";
-import { products } from "./products.js?v=20261207-5";
+import { products } from "./products.js?v=20261207-6";
 import { kitContent } from "./kit-content.js?v=20261207-2";
 
 const detail = document.querySelector("#kit-detail");

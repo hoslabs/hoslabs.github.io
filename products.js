@@ -1,6 +1,6 @@
 export const products = {
   history: {
-    image: "assets/first-mosfet.webp?v=0.8.8",
+    image: "assets/first-mosfet.webp?v=0.8.9",
     reference: "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/",
     alt: ["최초의 MOSFET 구조를 재현한 입체 모형", "A three-dimensional model of the first MOSFET"],
     points: [
@@ -10,7 +10,7 @@ export const products = {
     ],
   },
   "first-transistor": {
-    image: "assets/first-transistor.webp?v=20261207-4",
+    image: "assets/first-transistor.webp?v=0.3",
     reference: "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
     alt: ["투명 C형 지지대, 굽은 스프링, 저마늄에 닿는 두 금박 접점을 재현한 최초의 점접촉 트랜지스터 모형", "Model of the first point-contact transistor with a clear C-shaped frame, bent spring, and two gold-foil contacts on germanium"],
     points: [
@@ -28,7 +28,7 @@ export const products = {
     ],
   },
   "floating-gate-memory": {
-    image: "assets/floating-gate-memory.webp",
+    image: "assets/floating-gate-memory.webp?v=20261207-6",
     reference: "https://www.nokia.com/bell-labs/publications-and-media/publications/bstj-briefs-a-floating-gate-and-its-application-to-memory-devices/",
     alt: ["제어 게이트, 위쪽 절연층, 플로팅 게이트, 아래쪽 절연층을 분리해 보여 주는 1967년 플로팅 게이트 메모리 개념 모형", "Exploded 1967 floating-gate memory concept model showing the control gate, upper insulator, floating gate, and lower insulator"],
     points: [
