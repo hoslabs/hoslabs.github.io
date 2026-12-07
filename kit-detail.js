@@ -1,5 +1,5 @@
 import { localized } from "./locale.js";
-import { products } from "./products.js?v=20261207-4";
+import { products } from "./products.js?v=20261207-5";
 import { kitContent } from "./kit-content.js?v=20261207-2";
 
 const detail = document.querySelector("#kit-detail");
@@ -51,7 +51,7 @@ async function loadKit() {
     const art = card.querySelector("img");
     const proposal = card.querySelector(".proposal");
     const image = document.querySelector("#kit-image");
-    image.hidden = !art;
+    image.closest(".kit-detail-media").hidden = !art;
     if (art) {
       image.src = art.getAttribute("src");
       image.width = Number(art.getAttribute("width"));

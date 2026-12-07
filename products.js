@@ -20,9 +20,7 @@ export const products = {
     ],
   },
   "first-ic": {
-    image: "assets/first-ic.webp",
     reference: "https://www.computerhistory.org/revolution/story/276",
-    alt: ["저마늄 기판 위 회로 소자와 금선 연결을 보여 주는 잭 킬비의 초기 집적회로 모형", "A model of Jack Kilby’s early integrated circuit showing elements and gold wires on a germanium substrate"],
     points: [
       ["텍사스 인스트루먼츠에서 잭 킬비가 시연한 위상천이 발진기 구조를 살펴봅니다.", "Examine the phase-shift oscillator that Jack Kilby demonstrated at Texas Instruments."],
       ["저마늄 한 조각에 트랜지스터와 커패시터, 저항에 해당하는 영역이 어떻게 집적됐는지 살펴봅니다.", "See how a transistor, a capacitor, and regions that acted as resistors shared a single piece of germanium."],
