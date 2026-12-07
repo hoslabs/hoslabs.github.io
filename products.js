@@ -1,6 +1,6 @@
 export const products = {
   history: {
-    image: "assets/first-mosfet.webp",
+    image: "assets/first-mosfet.webp?v=0.8.8",
     reference: "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/",
     alt: ["최초의 MOSFET 구조를 재현한 입체 모형", "A three-dimensional model of the first MOSFET"],
     points: [
