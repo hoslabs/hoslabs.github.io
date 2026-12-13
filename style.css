@@ -267,10 +267,10 @@ dialog::backdrop { background: #171717b8; }
 .swatch-junctions { background: #da8c56; }
 .swatch-insulator { background: #cfdfe8; }
 .swatch-silicon { background: #728fa8; }
-#kit-colors[data-kit="finfet"] .swatch-gate { background: #de3930; }
-#kit-colors[data-kit="finfet"] .swatch-junctions { background: #bace74; }
-#kit-colors[data-kit="finfet"] .swatch-insulator { background: #a0c3cb; }
-#kit-colors[data-kit="finfet"] .swatch-silicon { background: #818a94; }
+#kit-colors:is([data-kit="mosfet"], [data-kit="finfet"]) .swatch-gate { background: #de3930; }
+#kit-colors:is([data-kit="mosfet"], [data-kit="finfet"]) .swatch-junctions { background: #bace74; }
+#kit-colors:is([data-kit="mosfet"], [data-kit="finfet"]) .swatch-insulator { background: #a0c3cb; }
+#kit-colors:is([data-kit="mosfet"], [data-kit="finfet"]) .swatch-silicon { background: #818a94; }
 .detail-status { margin-bottom: 1.15rem; color: var(--muted); font-size: .91rem; }
 .detail-reference { display: inline-block; margin-bottom: .65rem; font-size: .91rem; font-weight: 600; color: var(--accent); text-decoration: underline; text-underline-offset: .15em; }
 

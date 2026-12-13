@@ -38,9 +38,9 @@ export const products = {
     ],
   },
   mosfet: {
-    image: "assets/nmos-layers.webp",
+    image: "assets/catalog/mosfet.webp?v=nmos-0.4",
     componentColors: true,
-    alt: ["주황색 소스와 드레인, 투명한 절연층, 남색 게이트를 분리해 보여 주는 평면형 nMOS 모형", "Exploded planar nMOS model showing orange source and drain, a clear insulator, and a navy gate"],
+    alt: ["회색 기판에 연두색 소스와 드레인을 끼우고 그 사이의 반투명 절연막 위에 빨간 게이트를 얹은 평면형 NMOS 모형", "Assembled planar NMOS model with a red gate on a translucent insulator between the light green source and drain on a gray substrate"],
     points: [
       ["소스와 드레인 사이에서 채널이 형성되는 위치를 확인합니다.", "Find where the channel forms between the source and drain."],
       ["투명 절연층을 놓고 그 위에 게이트를 배치합니다.", "Place the gate above the transparent insulating layer."],
