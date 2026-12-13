@@ -130,6 +130,7 @@ export const kitContent = {
     ],
   },
   dram: {
+    alt: ["하늘색 비트라인, 빨간색 워드라인과 원통형 커패시터의 단면이 보이는 1T1C DRAM 모형", "1T1C DRAM model with a light blue bit line, a red word line and a cutaway cylindrical capacitor"],
     goals: [
       ["접근 트랜지스터와 저장 커패시터의 역할을 구분합니다.", "Distinguish the roles of the access transistor and storage capacitor."],
       ["워드라인이 셀을 선택한 뒤 비트라인에서 저장 노드까지 전하의 경로를 추적합니다.", "Trace the charge path from the bit line to the storage node when the word line selects the cell."],
