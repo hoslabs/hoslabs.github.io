@@ -85,7 +85,7 @@ export const products = {
     ],
   },
   flash: {
-    image: "assets/catalog/flash-memory.webp?v=ono-0.2",
+    image: "assets/catalog/flash-memory.webp?v=ono-0.2-3c3cc8b",
     alt: ["빨간 게이트 아래 두 반투명 산화막 사이에 하늘색 전하 포획 질화막을 끼운 플래시 메모리 모형", "Flash memory model with a blue charge-trapping nitride layer between two translucent oxide layers beneath the red gate"],
     points: [
       ["산화막–질화막–산화막(ONO)을 순서대로 쌓고 전하가 포획되는 질화막을 찾습니다.", "Assemble the oxide–nitride–oxide (ONO) stack and identify the charge-trapping nitride layer."],
