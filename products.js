@@ -48,9 +48,9 @@ export const products = {
     ],
   },
   finfet: {
-    image: "assets/catalog/finfet.webp?v=1fin-0.1",
+    image: "assets/catalog/finfet.webp?v=1fin-0.2",
     componentColors: true,
-    alt: ["회색 기판 위에 연두색 소스와 드레인이 있고, 그 사이의 핀을 빨간 게이트가 감싸는 단일 핀 FinFET 조립 모형", "Assembled single-fin FinFET model with a red gate around the fin between a light green source and drain on a gray substrate"],
+    alt: ["빨간 게이트와 반투명 측벽 스페이서 양옆에 마름모꼴 단면의 연두색 소스와 드레인이 있는 단일 핀 FinFET 모형", "Single-fin FinFET model with a red gate, translucent sidewall spacers and light green source and drain regions with diamond-shaped cross sections"],
     points: [
       ["실리콘 핀의 양 끝에서 소스와 드레인을 찾습니다.", "Find the source and drain at opposite ends of the silicon fin."],
       ["핀과 게이트 사이의 절연층을 따라가며 게이트가 핀의 윗면과 양쪽 측면을 감싸는 위치를 확인합니다.", "Trace the insulator between the fin and gate to see how the gate wraps over the top and down both sides."],
