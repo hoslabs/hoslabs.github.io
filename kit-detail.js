@@ -1,5 +1,5 @@
 import { localized } from "./locale.js";
-import { products } from "./products.js?v=20261207-6";
+import { products } from "./products.js?v=20261213-1";
 import { kitContent } from "./kit-content.js?v=20261207-2";
 
 const detail = document.querySelector("#kit-detail");
@@ -67,7 +67,9 @@ async function loadKit() {
       reference.href = referenceUrl;
       reference.hidden = false;
     }
-    document.querySelector("#kit-colors").hidden = !legacy?.componentColors;
+    const colorKey = document.querySelector("#kit-colors");
+    colorKey.hidden = !legacy?.componentColors;
+    colorKey.dataset.kit = key;
 
     function render() {
       const name = localizeElement(title);
