@@ -156,12 +156,14 @@ export const kitContent = {
   },
   finfet: {
     components: [
-      ["실리콘 핀과 소스·드레인 모형", "Model silicon fin, source, and drain"],
-      ["핀을 감싸는 게이트와 절연층의 표현", "Representations of the gate and insulator wrapped around the fin"],
+      ["실리콘 핀이 하나 또는 두 개 솟은 기판과 소자분리막(STI)", "A substrate with one or two silicon fins and a shallow trench isolation (STI) insert"],
+      ["핀마다 따로 끼우는 소스와 드레인 한 쌍", "One removable source and drain pair per fin"],
+      ["게이트 절연막과 측벽 스페이서를 합친 반투명 부품, 게이트 한 개", "A translucent gate insulator with sidewall spacers and one gate"],
     ],
     assembly: [
-      ["핀의 양 끝에 소스와 드레인이 놓인 방향을 확인합니다.", "Orient the model to identify the source and drain at the ends of the fin."],
-      ["핀과 게이트가 만나는 단면을 보고 게이트가 덮는 세 면을 찾습니다.", "View the fin and gate in cross section and find the three faces the gate covers."],
+      ["흰색 소자분리막의 구멍을 핀에 맞춰 내린 뒤 반투명 부품을 핀 중앙에 씌웁니다.", "Lower the white STI insert over the fins, then fit the translucent piece over the center of the channel."],
+      ["핀마다 왼쪽에 소스(S), 오른쪽에 드레인(D)을 끼웁니다. 2핀 모형은 뒤쪽 핀부터 조립합니다.", "Fit the source (S) on the left and the drain (D) on the right of each fin. On the two-fin model, start with the rear fin."],
+      ["빨간 게이트를 수평으로 내리면서 각 핀의 윗면과 양쪽 옆면을 어떻게 감싸는지 관찰합니다.", "Lower the red gate evenly and observe how it wraps around the top and both sides of each fin."],
     ],
   },
   hbm: {

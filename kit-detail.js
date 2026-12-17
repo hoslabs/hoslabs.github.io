@@ -1,6 +1,6 @@
 import { localized } from "./locale.js";
-import { products } from "./products.js?v=20261213-5";
-import { kitContent } from "./kit-content.js?v=20261213-6";
+import { products } from "./products.js?v=20261217-1";
+import { kitContent } from "./kit-content.js?v=20261217-1";
 
 const detail = document.querySelector("#kit-detail");
 const status = document.querySelector("#kit-status");
